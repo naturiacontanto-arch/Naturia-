@@ -1,0 +1,600 @@
+1
+00:00:00,400 --> 00:00:03,440
+El olor de tu árbol de Navidad es un arma.
+
+2
+00:00:03,440 --> 00:00:06,560
+Los ojos de un reno cambian de color en invierno.
+
+3
+00:00:06,560 --> 00:00:08,560
+Y la estrella de Belén...
+
+4
+00:00:08,560 --> 00:00:10,870
+quizás no era una estrella.
+
+5
+00:00:10,870 --> 00:00:13,630
+Soy Axo, y esto es Ciencia con Axo.
+
+6
+00:00:13,630 --> 00:00:16,590
+Hoy es Nochebuena, y tengo cinco cajas.
+
+7
+00:00:16,590 --> 00:00:18,910
+En cada una hay un misterio de la Navidad
+
+8
+00:00:18,910 --> 00:00:20,870
+que la ciencia puede explicar.
+
+9
+00:00:20,870 --> 00:00:23,790
+Bueno, casi. Porque la última caja, te
+
+10
+00:00:23,790 --> 00:00:26,110
+aviso, todavía no tiene una respuesta
+
+11
+00:00:26,110 --> 00:00:27,020
+segura.
+
+12
+00:00:28,358 --> 00:00:29,798
+Caja número uno:
+
+13
+00:00:29,798 --> 00:00:31,078
+un copo de nieve.
+
+14
+00:00:31,078 --> 00:00:32,518
+Cuéntale los brazos:
+
+15
+00:00:32,518 --> 00:00:34,518
+seis. Mira otro:
+
+16
+00:00:34,518 --> 00:00:36,678
+seis. ¿Por qué seis?
+
+17
+00:00:36,678 --> 00:00:39,798
+Esa misma pregunta se la hizo, hace más de cuatrocientos
+
+18
+00:00:39,798 --> 00:00:41,918
+años, un astrónomo famoso:
+
+19
+00:00:41,918 --> 00:00:43,398
+Johannes Kepler.
+
+20
+00:00:43,398 --> 00:00:46,278
+En 1611 le dio a un amigo un regalo de Año
+
+21
+00:00:46,278 --> 00:00:47,878
+Nuevo muy raro:
+
+22
+00:00:47,878 --> 00:00:50,358
+un librito sobre por qué la nieve tiene seis
+
+23
+00:00:50,358 --> 00:00:53,158
+esquinas. ¿Y encontró la respuesta?
+
+24
+00:00:53,158 --> 00:00:56,198
+No. Estaba seguro de que no era casualidad,
+
+25
+00:00:56,198 --> 00:00:58,118
+pero le faltaba una pieza:
+
+26
+00:00:58,118 --> 00:00:59,558
+las moléculas.
+
+27
+00:00:59,558 --> 00:01:02,198
+Cuando el agua se congela, sus moléculas se acomodan
+
+28
+00:01:02,198 --> 00:01:05,238
+formando hexágonos, figuras de seis lados.
+
+29
+00:01:05,238 --> 00:01:08,038
+El copo crece sobre ese dibujo, y por eso le
+
+30
+00:01:08,038 --> 00:01:09,718
+salen seis brazos.
+
+31
+00:01:09,718 --> 00:01:11,558
+¿Y por qué no hay dos iguales?
+
+32
+00:01:11,558 --> 00:01:14,278
+Porque cada copo cae por su propio camino.
+
+33
+00:01:14,278 --> 00:01:16,438
+Un poquito más de frío por aquí, un poquito
+
+34
+00:01:16,438 --> 00:01:19,078
+más de humedad por allá, y el dibujo cambia.
+
+35
+00:01:19,078 --> 00:01:21,438
+Que dos copos vivan exactamente el mismo
+
+36
+00:01:21,438 --> 00:01:23,558
+viaje es casi imposible.
+
+37
+00:01:23,558 --> 00:01:26,318
+Guarda bien ese nombre, Kepler, porque va a volver
+
+38
+00:01:26,318 --> 00:01:27,748
+en la última caja.
+
+39
+00:01:29,108 --> 00:01:30,628
+Caja número dos:
+
+40
+00:01:30,628 --> 00:01:32,228
+el olor del árbol.
+
+41
+00:01:32,228 --> 00:01:34,148
+Para ti, huele a Navidad.
+
+42
+00:01:34,148 --> 00:01:36,468
+Para un insecto, es una advertencia:
+
+43
+00:01:36,468 --> 00:01:37,988
+¡no me comas!
+
+44
+00:01:37,988 --> 00:01:39,948
+Los pinos y los abetos fabrican unas
+
+45
+00:01:39,948 --> 00:01:42,148
+sustancias llamadas terpenos.
+
+46
+00:01:42,148 --> 00:01:44,588
+Una de las más conocidas es el pineno.
+
+47
+00:01:44,588 --> 00:01:46,948
+Sí, se llama así por el pino.
+
+48
+00:01:46,948 --> 00:01:49,028
+Los terpenos le ayudan al árbol a espantar
+
+49
+00:01:49,028 --> 00:01:51,108
+insectos y otros animales que quieren
+
+50
+00:01:51,108 --> 00:01:52,508
+comerse sus hojas.
+
+51
+00:01:52,508 --> 00:01:55,308
+Y en los abetos van dentro de la resina, esa
+
+52
+00:01:55,308 --> 00:01:58,188
+cosa pegajosa que tapa las heridas del tronco.
+
+53
+00:01:58,188 --> 00:02:01,228
+Cuando el árbol entra a una casa tibia, los terpenos
+
+54
+00:02:01,228 --> 00:02:03,988
+más pequeños se evaporan, flotan por el aire
+
+55
+00:02:03,988 --> 00:02:05,548
+y llegan a tu nariz.
+
+56
+00:02:05,548 --> 00:02:08,268
+O sea que tu sala huele a Navidad gracias al escudo
+
+57
+00:02:08,268 --> 00:02:11,148
+de un árbol. Y espera, que hay más.
+
+58
+00:02:11,148 --> 00:02:14,828
+En los bosques, ese pineno sube al aire, se transforma,
+
+59
+00:02:14,828 --> 00:02:17,401
+y ayuda a formar las semillas de las nubes.
+
+60
+00:02:17,401 --> 00:02:20,658
+¡El olor del bosque ayuda a fabricar nubes!
+
+61
+00:02:21,942 --> 00:02:23,542
+Caja número tres:
+
+62
+00:02:23,542 --> 00:02:26,582
+una tarjeta de Navidad llena de nieve.
+
+63
+00:02:26,582 --> 00:02:29,342
+Miro por la ventana en Ecuador, y...
+
+64
+00:02:29,342 --> 00:02:31,862
+nada. ¿Dónde está mi nieve?
+
+65
+00:02:31,862 --> 00:02:34,582
+La Tierra gira inclinada, unos veintitrés
+
+66
+00:02:34,582 --> 00:02:35,822
+grados y medio.
+
+67
+00:02:35,822 --> 00:02:37,982
+En diciembre, la mitad norte se inclina
+
+68
+00:02:37,982 --> 00:02:41,382
+hacia el lado contrario al Sol, y allá es invierno.
+
+69
+00:02:41,382 --> 00:02:44,142
+La mitad sur recibe el Sol más directo:
+
+70
+00:02:44,142 --> 00:02:47,342
+en Argentina, en Chile y en Australia es verano,
+
+71
+00:02:47,342 --> 00:02:49,702
+y la Navidad puede ser en la playa.
+
+72
+00:02:49,702 --> 00:02:51,462
+¿Y en la mitad del mundo?
+
+73
+00:02:51,462 --> 00:02:53,382
+En los Andes del Ecuador, la temperatura
+
+74
+00:02:53,382 --> 00:02:56,062
+promedio cambia menos de dos grados de un mes
+
+75
+00:02:56,062 --> 00:02:58,862
+a otro. Aquí no hay un invierno que traiga
+
+76
+00:02:58,862 --> 00:03:01,062
+la nieve. Pero hay un truco:
+
+77
+00:03:01,062 --> 00:03:04,422
+si el invierno no viene, tú subes a buscarlo.
+
+78
+00:03:04,422 --> 00:03:06,662
+Por cada mil metros que subes, hace unos
+
+79
+00:03:06,662 --> 00:03:08,462
+seis grados y medio menos.
+
+80
+00:03:08,462 --> 00:03:11,382
+Y cerca de los cinco mil metros, hay nieve y hielo
+
+81
+00:03:11,382 --> 00:03:14,302
+todo el año. Así que sí existe una Navidad
+
+82
+00:03:14,302 --> 00:03:16,022
+blanca en la mitad del mundo:
+
+83
+00:03:16,022 --> 00:03:19,812
+en la cumbre del Chimborazo, del Cotopaxi y del Cayambe.
+
+84
+00:03:21,157 --> 00:03:23,167
+Ahora viene el dato más raro.
+
+85
+00:03:23,167 --> 00:03:24,767
+Caja número cuatro:
+
+86
+00:03:24,767 --> 00:03:26,607
+los ojos de un reno.
+
+87
+00:03:26,607 --> 00:03:28,687
+En verano, brillan dorados.
+
+88
+00:03:28,687 --> 00:03:30,927
+En invierno, brillan azules.
+
+89
+00:03:30,927 --> 00:03:32,607
+¡Y es el mismo reno!
+
+90
+00:03:32,607 --> 00:03:33,887
+¿Cómo lo hace?
+
+91
+00:03:33,887 --> 00:03:36,327
+Detrás de la retina, el reno tiene una especie
+
+92
+00:03:36,327 --> 00:03:38,287
+de espejo, como los gatos.
+
+93
+00:03:38,287 --> 00:03:40,767
+Por eso sus ojos brillan en la noche.
+
+94
+00:03:40,767 --> 00:03:43,807
+Ahora, en el Ártico, en pleno verano el Sol
+
+95
+00:03:43,807 --> 00:03:46,927
+no se esconde, y en pleno invierno no sale.
+
+96
+00:03:46,927 --> 00:03:49,247
+Entonces, el espejo se ajusta.
+
+97
+00:03:49,247 --> 00:03:52,087
+Las fibras que lo forman se juntan más, y el reflejo
+
+98
+00:03:52,087 --> 00:03:54,687
+pasa de dorado a azul profundo.
+
+99
+00:03:54,687 --> 00:03:57,247
+Con el espejo azul, el ojo del reno se vuelve
+
+100
+00:03:57,247 --> 00:03:59,687
+mucho más sensible a la poca luz que hay.
+
+101
+00:03:59,687 --> 00:04:02,500
+A cambio, ve un poquito más borroso.
+
+102
+00:04:02,500 --> 00:04:04,127
+¿Y para qué le sirve?
+
+103
+00:04:04,127 --> 00:04:06,207
+Los científicos creen que le ayuda a descubrir
+
+104
+00:04:06,207 --> 00:04:08,567
+a tiempo a un lobo en la oscuridad.
+
+105
+00:04:08,567 --> 00:04:11,447
+Lo descubrieron investigadores de Londres y de Noruega,
+
+106
+00:04:11,447 --> 00:04:13,597
+y lo publicaron en 2013.
+
+107
+00:04:14,858 --> 00:04:16,298
+Y la última caja:
+
+108
+00:04:16,298 --> 00:04:17,978
+la estrella de Belén.
+
+109
+00:04:17,978 --> 00:04:20,138
+¿Y si no era una estrella?
+
+110
+00:04:20,138 --> 00:04:22,458
+El Evangelio de Mateo cuenta que unos sabios
+
+111
+00:04:22,458 --> 00:04:24,618
+de Oriente vieron una estrella y llegaron
+
+112
+00:04:24,618 --> 00:04:27,418
+hasta Belén. Los astrónomos llevan siglos
+
+113
+00:04:27,418 --> 00:04:30,298
+preguntándose qué pudo brillar en el cielo.
+
+114
+00:04:30,298 --> 00:04:32,578
+¿Y sabes quién fue uno de los primeros en buscar
+
+115
+00:04:32,578 --> 00:04:33,898
+una explicación?
+
+116
+00:04:33,898 --> 00:04:37,018
+¡Kepler! El mismo del copo de nieve.
+
+117
+00:04:37,018 --> 00:04:39,258
+Hoy hay tres sospechosos.
+
+118
+00:04:39,258 --> 00:04:40,698
+Sospechoso uno:
+
+119
+00:04:40,698 --> 00:04:43,498
+un cometa. El cometa Halley pasó en el año
+
+120
+00:04:43,498 --> 00:04:45,258
+doce antes de Cristo.
+
+121
+00:04:45,258 --> 00:04:48,058
+Y en el año cinco antes de Cristo, los astrónomos
+
+122
+00:04:48,058 --> 00:04:49,978
+chinos anotaron otro.
+
+123
+00:04:49,978 --> 00:04:51,498
+Sospechoso dos:
+
+124
+00:04:51,498 --> 00:04:53,978
+una nova, una estrella que de pronto brilla
+
+125
+00:04:53,978 --> 00:04:56,698
+muchísimo más, y luego se apaga.
+
+126
+00:04:56,698 --> 00:04:58,218
+Sospechoso tres:
+
+127
+00:04:58,218 --> 00:04:59,898
+dos planetas juntos.
+
+128
+00:04:59,898 --> 00:05:02,938
+En el año siete antes de Cristo, Júpiter y Saturno
+
+129
+00:05:02,938 --> 00:05:06,298
+pasaron unos ocho meses muy cerquita en el cielo.
+
+130
+00:05:06,298 --> 00:05:09,418
+¿Y cuál fue? La respuesta honesta es:
+
+131
+00:05:09,418 --> 00:05:10,618
+no lo sabemos.
+
+132
+00:05:10,618 --> 00:05:13,258
+Ninguno encaja perfecto con el relato.
+
+133
+00:05:13,258 --> 00:05:15,898
+Y para millones de personas fue un milagro,
+
+134
+00:05:15,898 --> 00:05:18,378
+y eso no se mide con un telescopio.
+
+135
+00:05:18,378 --> 00:05:21,098
+Pero algo parecido sí lo vimos nosotros.
+
+136
+00:05:21,098 --> 00:05:24,618
+El 21 de diciembre de 2020, Júpiter y Saturno
+
+137
+00:05:24,618 --> 00:05:27,018
+se juntaron tanto en el cielo, que los podías
+
+138
+00:05:27,018 --> 00:05:28,858
+tapar con el dedo meñique.
+
+139
+00:05:28,858 --> 00:05:30,058
+Mucha gente la llamó:
+
+140
+00:05:30,058 --> 00:05:31,848
+la estrella de Navidad.
+
+141
+00:05:33,108 --> 00:05:37,338
+Cinco cajas abiertas, y una sigue siendo un misterio.
+
+142
+00:05:37,338 --> 00:05:39,188
+Ahora cuéntame en los comentarios:
+
+143
+00:05:39,188 --> 00:05:41,668
+¿Qué crees tú que fue la estrella de Belén?
+
+144
+00:05:41,668 --> 00:05:44,548
+¿Un cometa, o dos planetas?
+
+145
+00:05:44,548 --> 00:05:47,268
+Y esta noche, si el cielo está despejado,
+
+146
+00:05:47,268 --> 00:05:48,548
+mira hacia arriba.
+
+147
+00:05:48,548 --> 00:05:51,348
+A lo mejor el regalo más bonito es una buena
+
+148
+00:05:51,348 --> 00:05:53,658
+pregunta. ¡Feliz Navidad!
+
+149
+00:05:53,658 --> 00:05:56,199
+Suscríbete a Naturia para más ciencia con Axo.
+
+150
+00:05:56,199 --> 00:05:57,160
+¡Nos vemos!
+
